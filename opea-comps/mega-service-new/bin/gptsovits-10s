@@ -1,0 +1,14 @@
+#! /usr/bin/bash
+
+curl -X POST "http://127.0.0.1:9880" \
+-H "Content-Type: application/json" \
+-d @- \
+--output output-NL-short-sample.wav << 'EOF'
+{
+    "refer_wav_path": "/audio/input-NL-short-sample.wav",
+    "prompt_text": "Newfoundland—a land of rugged beauty and heartfelt charm. Begin your journey in St. John’s, the colorful and historic capital, where jellybean row houses and Signal Hill tell stories of the past. Venture to Cape Spear, the easternmost point in North America, and witness the sun rising over the Atlantic.",
+    "prompt_language": "en",
+    "text": "This is a new sentence using my cloned voice, do you think it is any good?  It is a nice sunny day outside in Newfoundland.",
+    "text_language": "en"
+}
+EOF

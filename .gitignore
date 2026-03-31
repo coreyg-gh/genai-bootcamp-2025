@@ -1,0 +1,10 @@
+venv/
+# Vector store / database files
+*.sqlite3
+*.sqlite
+*.db
+# Log files
+*.log
+logs/
+# OS files
+.DS_Store
